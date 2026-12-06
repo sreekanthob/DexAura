@@ -6,7 +6,7 @@ DexAura is a native Windows 11 x64 network monitor. It shows live upload and dow
 
 1. Download `DexAura-v1.14.0-win-x64.zip` from [GitHub Releases](https://github.com/sreekanthob/DexAura/releases).
 2. Extract it to a folder you plan to keep. Run `DexAura.exe` to start the taskbar meter.
-3. Open the dashboard from the tray icon or run `DexAura.exe --report`. Use the tray menu to enable or disable **Start at sign-in**.
+3. Open the dashboard from the tray icon or run `DexAura.exe --report`. Use **Start at sign-in** on the Settings page to control automatic startup.
 
 DexAura and its collector are currently unsigned. Windows may show a publisher warning. The release includes a SHA-256 checksum.
 
