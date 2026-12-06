@@ -1,6 +1,6 @@
 # DexAura
 
-DexAura is a native Windows 11 x64 network monitor. It shows live upload and download speeds on the taskbar and provides a dashboard for data usage, network history, and screen time.
+DexAura is a native Windows 11 x64 taskbar network speed meter. It shows live upload and download speeds and provides a dashboard for bandwidth history, per-app data usage, and screen time.
 
 ## Run DexAura
 
@@ -11,6 +11,14 @@ DexAura is a native Windows 11 x64 network monitor. It shows live upload and dow
 DexAura and its collector are currently unsigned. Windows may show a publisher warning. The release includes a SHA-256 checksum.
 
 The optional live per-app collector requires administrator approval when you enable it. Windows-provided app attribution may be incomplete. For optional Windows taskbar materials, see [ExplorerTAP setup](ExplorerTAP.SOURCE.md).
+
+## Screenshots
+
+The dashboard and Taskbar Studio screenshots use demo data and a sample taskbar.
+
+![DexAura dashboard with sample network usage, screen time, and per-app totals](docs/images/dashboard-demo.png)
+
+![DexAura Taskbar Studio showing the Liquid Glass preview, placement settings, and widget controls](docs/images/taskbar-demo.png)
 
 ## Build from source
 
