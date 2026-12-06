@@ -1,0 +1,11 @@
+# Windows build and release outputs
+*.exe
+*.dll
+*.o
+*.res
+/dist/
+
+# Workspace notes and local captures
+/AGENTS.md
+/PROGRESS.md
+/screenshot_*.png
